@@ -46,13 +46,13 @@ The seven Dutch areas mapped in `data.json` are Port of Rotterdam, Amsterdam & Z
 
 ### At-berth CO₂, Norway and Finland (2019–2025 average)
 
-Inventory by the author from open port-call registers (Kystverket Kystdatahuset; Fintraffic Digitraffic, CC BY 4.0), auxiliary engines only, following Cunha, D. R., Oliveira, C. B. M., Santos, V. R. P., & Pereira Pinheiro, R. E. (2026). At-berth CO₂ emissions at a Brazilian bulk-heavy multi-cargo port: Drivers, shore power potential and implications for port decarbonisation management. *Case Studies on Transport Policy*, 26, 102005. https://doi.org/10.1016/j.cstp.2026.102005 (confirmed on [ribeirocunha.com](https://ribeirocunha.com/), [ORCID](https://orcid.org/0000-0003-2548-1237) and [Crossref](https://doi.org/10.1016/j.cstp.2026.102005); authors as in Crossref). The 2030 share applies the obligation to container and passenger ships above 5,000 GT staying more than two hours, in ports above the AFIR call thresholds. `data.json` contains 34 ports (19 in Norway, 15 in Finland).
+Inventory by the author from open port-call registers (Kystverket Kystdatahuset; Fintraffic Digitraffic, CC BY 4.0), auxiliary engines only, following Cunha, D. R., Oliveira, C. B. M., Santos, V. R. P., & Pereira Pinheiro, R. E. (2026). At-berth CO₂ emissions at a Brazilian bulk-heavy multi-cargo port: Drivers, shore power potential and implications for port decarbonisation management. *Case Studies on Transport Policy*, 26, 102005. https://doi.org/10.1016/j.cstp.2026.102005. The 2030 share applies the obligation to container and passenger ships above 5,000 GT staying more than two hours, in ports above the AFIR call thresholds. `data.json` contains 34 ports (19 in Norway, 15 in Finland).
 
 ### At-berth CO₂, EU (MRV)
 
 EMSA THETIS-MRV, 2025 publication (version of 21 July 2026), full emission reports, field "CO₂ emissions which occurred within ports under a MS jurisdiction at berth" ([mrv.emsa.europa.eu](https://mrv.emsa.europa.eu/)).
 
-- The carbon cost counts only ships with emissions to report under the EU ETS and applies the 2025 phase-in (70% of verified CO₂; all at-berth emissions are in scope) at the 2025 average allowance price of €74 per tonne (ESMA, 2026); allowances are surrendered later, at the price of the day.
+- The carbon cost counts only ships with emissions to report under the EU ETS and applies the 2025 phase-in (70% of verified CO₂; all at-berth emissions are in scope) at a reference allowance price of €83.92 per tonne (EEX auction clearing price, 3 December 2026), not the 2025 average; allowances are surrendered later, at the price of the day.
 - The 2026 figure applies 100% of CO₂-equivalent at the same price.
 - Offshore ships enter the ETS in 2027 and are left out of both cost figures.
 - Partial reports (ships that changed company during the year) are excluded, as they may overlap with full reports; full reports total 150 Mt of CO₂.
